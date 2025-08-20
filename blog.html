@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallpaper Blog - Tips, Trends & Guides | Alabubu Wallpaper</title>
+    <meta name="description" content="Discover the latest wallpaper trends, design tips, and comprehensive guides. Learn about 4K wallpapers, choosing the perfect background, and more.">
+    <meta name="keywords" content="wallpaper blog, design tips, 4K wallpapers, wallpaper trends, desktop backgrounds">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .blog-hero {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        .blog-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 20px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+        }
+        .blog-main {
+            /* Main content area */
+        }
+        .blog-sidebar {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 8px;
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+        .article-card {
+            background: white;
+            margin-bottom: 3rem;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .article-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        .article-image {
+            width: 100%;
+            height: 250px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .article-date {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+        .article-content {
+            padding: 2rem;
+        }
+        .article-content h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        .article-content h2 a {
+            color: inherit;
+            text-decoration: none;
+        }
+        .article-content h2 a:hover {
+            color: #3498db;
+        }
+        .article-excerpt {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        .article-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #999;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        .read-more-btn {
+            background: #3498db;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        .read-more-btn:hover {
+            background: #2980b9;
+        }
+        .sidebar-widget {
+            margin-bottom: 2rem;
+        }
+        .sidebar-widget h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+        .popular-posts {
+            list-style: none;
+            padding: 0;
+        }
+        .popular-posts li {
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #dee2e6;
+        }
+        .popular-posts li:last-child {
+            border-bottom: none;
+        }
+        .popular-posts a {
+            color: #2c3e50;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .popular-posts a:hover {
+            color: #3498db;
+        }
+        .tag-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .tag {
+            background: white;
+            color: #2c3e50;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            border: 1px solid #dee2e6;
+            transition: all 0.3s;
+        }
+        .tag:hover {
+            background: #3498db;
+            color: white;
+            border-color: #3498db;
+        }
+        @media (max-width: 768px) {
+            .blog-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .blog-sidebar {
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>Alabubu Wallpaper</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="blog-hero">
+            <div class="container">
+                <h1>Wallpaper Blog</h1>
+                <p>Tips, trends, and guides for the perfect digital backgrounds</p>
+            </div>
+        </section>
+
+        <section class="blog-container">
+            <div class="blog-main">
+                
+                <!-- Article 1 -->
+                <article class="article-card">
+                    <div class="article-image" style="background: linear-gradient(45deg, #667eea, #764ba2);">
+                        <div class="article-date">Jan 15, 2024</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span>By Sarah Chen</span>
+                            <span>5 min read</span>
+                        </div>
+                        <h2><a href="blog/how-to-choose-perfect-wallpaper.html">How to Choose the Perfect Wallpaper for Your Device</a></h2>
+                        <p class="article-excerpt">
+                            Selecting the right wallpaper can transform your digital experience and boost productivity. Learn the essential factors to consider when choosing wallpapers for different devices, screen sizes, and usage scenarios. From color psychology to resolution requirements, we'll guide you through making the perfect choice.
+                        </p>
+                        <a href="blog/how-to-choose-perfect-wallpaper.html" class="read-more-btn">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-card">
+                    <div class="article-image" style="background: linear-gradient(45deg, #2193b0, #6dd5ed);">
+                        <div class="article-date">Jan 10, 2024</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span>By Michael Rodriguez</span>
+                            <span>7 min read</span>
+                        </div>
+                        <h2><a href="blog/4k-wallpapers-guide.html">The Ultimate Guide to 4K Wallpapers: Everything You Need to Know</a></h2>
+                        <p class="article-excerpt">
+                            4K resolution has revolutionized the wallpaper experience, offering unprecedented clarity and detail. Discover what makes 4K wallpapers special, how to find the best ones, and why they're essential for modern high-resolution displays. Plus, learn about optimization techniques for different devices.
+                        </p>
+                        <a href="blog/4k-wallpapers-guide.html" class="read-more-btn">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-card">
+                    <div class="article-image" style="background: linear-gradient(45deg, #11998e, #38ef7d);">
+                        <div class="article-date">Jan 5, 2024</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span>By Emma Thompson</span>
+                            <span>6 min read</span>
+                        </div>
+                        <h2><a href="blog/wallpaper-trends-2024.html">Top Wallpaper Trends for 2024: What's Hot in Digital Backgrounds</a></h2>
+                        <p class="article-excerpt">
+                            Stay ahead of the curve with the latest wallpaper trends dominating 2024. From minimalist designs to AI-generated art, explore the styles that are shaping digital aesthetics this year. Get inspired by trending color palettes, themes, and design elements that will keep your devices looking fresh.
+                        </p>
+                        <a href="blog/wallpaper-trends-2024.html" class="read-more-btn">Read More</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <aside class="blog-sidebar">
+                <div class="sidebar-widget">
+                    <h3>Popular Posts</h3>
+                    <ul class="popular-posts">
+                        <li>
+                            <a href="blog/how-to-choose-perfect-wallpaper.html">How to Choose the Perfect Wallpaper for Your Device</a>
+                            <small style="color: #999; display: block; margin-top: 0.25rem;">Jan 15, 2024</small>
+                        </li>
+                        <li>
+                            <a href="blog/4k-wallpapers-guide.html">The Ultimate Guide to 4K Wallpapers</a>
+                            <small style="color: #999; display: block; margin-top: 0.25rem;">Jan 10, 2024</small>
+                        </li>
+                        <li>
+                            <a href="blog/wallpaper-trends-2024.html">Top Wallpaper Trends for 2024</a>
+                            <small style="color: #999; display: block; margin-top: 0.25rem;">Jan 5, 2024</small>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-widget">
+                    <h3>Categories</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 0.5rem;"><a href="categories.html#nature" style="color: #2c3e50; text-decoration: none;">Nature Wallpapers</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="categories.html#abstract" style="color: #2c3e50; text-decoration: none;">Abstract Art</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="categories.html#technology" style="color: #2c3e50; text-decoration: none;">Technology</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="categories.html#minimal" style="color: #2c3e50; text-decoration: none;">Minimal Design</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="categories.html#space" style="color: #2c3e50; text-decoration: none;">Space & Cosmos</a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-widget">
+                    <h3>Tags</h3>
+                    <div class="tag-cloud">
+                        <a href="#" class="tag">4K</a>
+                        <a href="#" class="tag">HD</a>
+                        <a href="#" class="tag">Nature</a>
+                        <a href="#" class="tag">Abstract</a>
+                        <a href="#" class="tag">Minimal</a>
+                        <a href="#" class="tag">Technology</a>
+                        <a href="#" class="tag">Space</a>
+                        <a href="#" class="tag">Design Tips</a>
+                        <a href="#" class="tag">Trends</a>
+                    </div>
+                </div>
+
+                <div class="sidebar-widget">
+                    <h3>Newsletter</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Get the latest wallpapers and design tips delivered to your inbox.</p>
+                    <form style="display: flex; flex-direction: column; gap: 0.5rem;">
+                        <input type="email" placeholder="Your email address" style="padding: 0.75rem; border: 1px solid #dee2e6; border-radius: 4px;">
+                        <button type="submit" style="background: #3498db; color: white; padding: 0.75rem; border: none; border-radius: 4px; cursor: pointer;">Subscribe</button>
+                    </form>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Alabubu Wallpaper</h3>
+                    <p>Your source for premium HD wallpapers</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="categories.html#nature">Nature</a></li>
+                        <li><a href="categories.html#abstract">Abstract</a></li>
+                        <li><a href="categories.html#technology">Technology</a></li>
+                        <li><a href="categories.html#minimal">Minimal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alabubu Wallpaper. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Disallow admin and private directories
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Allow crawling of CSS and JS files
+Allow: /styles.css
+Allow: /script.js
+
+# Sitemap location
+Sitemap: https://alabubuwallpaper.org/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1

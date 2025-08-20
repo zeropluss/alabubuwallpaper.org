@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Alabubu Wallpaper</title>
+    <meta name="description" content="Get in touch with Alabubu Wallpaper. Send us your questions, feedback, or suggestions. We're here to help you find the perfect wallpapers.">
+    <meta name="keywords" content="contact alabubu wallpaper, wallpaper support, customer service">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-hero {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        .contact-form-section {
+            background: white;
+            padding: 3rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        .form-group label {
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            padding: 0.75rem;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+        .submit-btn {
+            background-color: #3498db;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .submit-btn:hover {
+            background-color: #2980b9;
+        }
+        .contact-info-section {
+            padding: 3rem;
+        }
+        .contact-info-section h2 {
+            color: #2c3e50;
+            margin-bottom: 2rem;
+        }
+        .contact-method {
+            margin-bottom: 2rem;
+        }
+        .contact-method h3 {
+            color: #3498db;
+            margin-bottom: 0.5rem;
+        }
+        .contact-method p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .contact-method a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        .contact-method a:hover {
+            text-decoration: underline;
+        }
+        .faq-section {
+            background-color: #f8f9fa;
+            padding: 4rem 0;
+        }
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .faq-item {
+            background: white;
+            margin-bottom: 1rem;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .faq-item h3 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+        .faq-item p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .office-hours {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+        .office-hours h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+        .office-hours ul {
+            list-style: none;
+            padding: 0;
+        }
+        .office-hours li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #dee2e6;
+        }
+        .office-hours li:last-child {
+            border-bottom: none;
+        }
+        @media (max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .contact-form-section {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>Alabubu Wallpaper</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>We're here to help and answer any questions you might have</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="contact-container">
+                <div class="contact-form-section">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="copyright">Copyright Issue</option>
+                                <option value="suggestion">Feature Suggestion</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="Please describe your inquiry in detail..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-section">
+                    <h2>Get in Touch</h2>
+                    
+                    <div class="contact-method">
+                        <h3>Email</h3>
+                        <p>For general inquiries and support:</p>
+                        <p><a href="mailto:hello@alabubuwallpaper.org">hello@alabubuwallpaper.org</a></p>
+                        <p>For partnership opportunities:</p>
+                        <p><a href="mailto:partners@alabubuwallpaper.org">partners@alabubuwallpaper.org</a></p>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <h3>Address</h3>
+                        <p>Alabubu Wallpaper<br>
+                        123 Digital Arts Building<br>
+                        Creative District<br>
+                        San Francisco, CA 94105<br>
+                        United States</p>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <h3>Social Media</h3>
+                        <p>Follow us for daily wallpaper updates and inspiration:</p>
+                        <p>
+                            <a href="#" target="_blank">Facebook</a> | 
+                            <a href="#" target="_blank">Twitter</a> | 
+                            <a href="#" target="_blank">Instagram</a> | 
+                            <a href="#" target="_blank">Pinterest</a>
+                        </p>
+                    </div>
+                    
+                    <div class="office-hours">
+                        <h3>Support Hours</h3>
+                        <ul>
+                            <li><strong>Monday - Friday:</strong> 9:00 AM - 6:00 PM PST</li>
+                            <li><strong>Saturday:</strong> 10:00 AM - 4:00 PM PST</li>
+                            <li><strong>Sunday:</strong> Closed</li>
+                        </ul>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: #666;">
+                            We typically respond to all inquiries within 24-48 hours during business days.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="faq-container">
+                <h2 style="text-align: center; margin-bottom: 3rem; color: #2c3e50;">Frequently Asked Questions</h2>
+                
+                <div class="faq-item">
+                    <h3>How do I download wallpapers?</h3>
+                    <p>Simply browse our collection, click on any wallpaper you like, and click the download button. Choose your preferred resolution and the download will start automatically. No registration required!</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Are the wallpapers really free?</h3>
+                    <p>Yes! All wallpapers on Alabubu Wallpaper are 100% free to download and use for personal purposes. We believe in making beautiful digital art accessible to everyone.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can I use these wallpapers commercially?</h3>
+                    <p>Most of our wallpapers are free for personal use only. For commercial use, please check the specific license information on each wallpaper's page or contact us for clarification.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>How often do you add new wallpapers?</h3>
+                    <p>We add new wallpapers daily! Our team constantly curates fresh content to ensure you always have something new to discover. Check back regularly or follow us on social media for updates.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can I submit my own wallpapers?</h3>
+                    <p>We're always looking for talented artists and photographers to contribute to our collection. Please use the contact form above and select "Partnership Opportunity" to learn more about our submission guidelines.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What resolutions are available?</h3>
+                    <p>We offer wallpapers in multiple resolutions to fit various devices, including HD (1920x1080), Full HD (1920x1200), 4K (3840x2160), and mobile resolutions. Each wallpaper page shows all available options.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>I found a copyright issue. What should I do?</h3>
+                    <p>We take copyright very seriously. If you believe any content infringes on your copyright, please contact us immediately using the form above and select "Copyright Issue" as the subject. Include relevant details and proof of ownership.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Alabubu Wallpaper</h3>
+                    <p>Your source for premium HD wallpapers</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="categories.html#nature">Nature</a></li>
+                        <li><a href="categories.html#abstract">Abstract</a></li>
+                        <li><a href="categories.html#technology">Technology</a></li>
+                        <li><a href="categories.html#minimal">Minimal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alabubu Wallpaper. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                subject: document.getElementById('subject').value,
+                message: document.getElementById('message').value
+            };
+            
+            // In a real application, this would send the data to a server
+            console.log('Form submitted:', formData);
+            
+            // Show success message
+            alert('Thank you for your message! We will get back to you within 24-48 hours.');
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>
